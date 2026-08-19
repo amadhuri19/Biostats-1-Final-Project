@@ -1,0 +1,67 @@
+                                                   The FREQ Procedure
+
+Table of TransGender by Discrim2
+
+Frequency
+Percent
+Expected
+Row Pct
+Col Pct
+
+TransGender |         0 |         1 |      Total
+------------+-----------+-----------+-----------
+nottrans    |         8 |         2 |         10
+            |     40.00 |     10.00 |      50.00
+            |      5.50 |      4.50 |           
+            |     80.00 |     20.00 |     100.00
+            |     72.73 |     22.22 |      50.00
+------------+-----------+-----------+-----------
+Trans       |         3 |         7 |         10
+            |     15.00 |     35.00 |      50.00
+            |      5.50 |      4.50 |           
+            |     30.00 |     70.00 |     100.00
+            |     27.27 |     77.78 |      50.00
+------------+-----------+-----------+-----------
+Total       |        11 |         9 |         20
+
+Statistics for Table of TransGender by Discrim2
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 5.0505       0.0246
+Likelihood Ratio Chi-Square               1 5.3002       0.0213
+Continuity Adj. Chi-Square                1 3.2323       0.0722
+Mantel-Haenszel Chi-Square                1 4.7980       0.0285
+
+Phi Coefficient                      0.5025
+Contingency Coefficient              0.4490
+Cramer's V                           0.5025
+
+WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            8
+Left-sided Pr <= F                             0.9973
+Right-sided Pr >= F                            0.0349
+
+Table Probability (P)                          0.0322
+Two-sided Pr <= P                              0.0698
+
+
+Relative Risk Estimates
+
+Type                                          Value    95% Lower    95% Upper
+----------------------------------------------------------------------------
+Case-Control (Odds Ratio)                    9.3333       1.1935      72.9907
+Cohort (Col1 Risk)                           2.6667       0.9848       7.2211
+Cohort (Col2 Risk)                           0.2857       0.0775       1.0529
+
+
+Sensitivity and Specificity
+
+Sensitivity                          0.7273
+Specificity                          0.7778
+Positive Predictive Value            0.8000
+Negative Predictive Value            0.7000
+

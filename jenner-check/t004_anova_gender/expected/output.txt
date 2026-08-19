@@ -1,0 +1,64 @@
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : Insecurity2
+
+                               N
+        Gender3              Obs              N           Mean        Std Dev        Minimum        Maximum
+        ---------------------------------------------------------------------------------------------------
+        Man                    6              6      2.5000000      1.0488088      1.0000000      4.0000000
+        Nonbinary              6              6      6.5000000      1.0488088      5.0000000      8.0000000
+        Woman                  6              6      3.5000000      1.0488088      2.0000000      5.0000000
+        ---------------------------------------------------------------------------------------------------
+
+
+          The ANOVA Procedure          
+        Class Level Information        
+
+Class       Levels  Values             
+--------  --------  -------------------
+Gender3          3  Man Nonbinary Woman
+
+Number of Observations Read        18
+Number of Observations Used        18
+
+Dependent Variable: Insecurity2
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+Gender3                  2         52.0000         26.0000      23.64     0.0000
+Error                   15         16.5000          1.1000          .          .
+Corrected Total         17         68.5000                          .          .
+
+R-Square: 0.7591  Root MSE: 1.0488  Mean: 4.1667
+
+
+Tukey's Studentized Range (HSD) Test for Insecurity2
+
+Alpha                            0.05
+Error Degrees of Freedom         15
+Error Mean Square                1.100000
+
+Level of          -----------Gender3----------
+Gender3               N         Mean      Std Dev
+
+Man                   6       2.5000       1.0488
+Nonbinary             6       6.5000       1.0488
+Woman                 6       3.5000       1.0488
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+Man - Nonbinary           -4.0000       0.6055          ***
+Man - Woman               -1.0000       0.6055             
+Nonbinary - Woman          3.0000       0.6055          ***
+
+Means with the same letter are not significantly different.
+
+   Lines Group Gender3                  Mean
+----------------------------------------------
+             A Nonbinary              6.5000
+             B Woman                  3.5000
+             B Man                    2.5000
+
+

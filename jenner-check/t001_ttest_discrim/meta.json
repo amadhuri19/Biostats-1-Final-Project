@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ttest_discrim",
+  "source_file": "FinalProject-AdhoraMadhuri.sas",
+  "source_blob_sha": "30f2f2865c676eb0ad22104610b901d56c6c64b4",
+  "source_commit": "98116b7ac292fbca94e49d842f63144f0089a4ac",
+  "notes": "Model 1: PROC MEANS + PROC TTEST comparing MHdays by Discrim2 (two-sample test). Synthetic 24-row sample with same two columns; PROC MEANS/TTEST logic unmodified from source."
+}

@@ -1,0 +1,22 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log_MHDays                                             
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2        10.79828      5.39914     65.17    <.0001
+Error                  17         1.40849      0.08285                    
+Corrected Total        19        12.20677                                 
+
+Root MSE           0.28784    R-Square            0.8846
+Dependent Mean       2.00936    Adj R-Sq            0.8710
+Coeff Var         14.32503
+
+                        Parameter Estimates                        
+
+Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  --------  --------------  --------  --------
+Intercept           1   0.86571         0.12873      6.73    <.0001
+Insecurity2         1   0.24960         0.04551      5.48    <.0001
+Discrim2            1   0.04088         0.26144      0.16    0.8776
+
